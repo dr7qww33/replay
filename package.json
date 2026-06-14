@@ -1,0 +1,12 @@
+{
+  "name": "parental-relay",
+  "version": "1.0.0",
+  "description": "Relay server for parental control screen streaming",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
